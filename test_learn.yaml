@@ -1,0 +1,24 @@
+Students:
+  - Name: "pkt"
+    Age: 10
+    Grade: 4
+    Address: |
+      Flat X-767, New Avenue,
+      Bandra 1, Mumbai,
+      Maharastra, India
+    Phone:
+      - 2344534534
+      - 8794534534
+      - 1238984535
+  - Name: "dfgd"
+    Age: 11
+    Grade: 5
+    Address: |
+      Flat A-34, Old Avenue,
+      Bandra 4, Mumbai,
+      Maharastra, India
+    Phone:
+      - 2344534534
+      - 8794534534
+      - 1238984535
+

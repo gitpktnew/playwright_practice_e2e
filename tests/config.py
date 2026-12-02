@@ -13,6 +13,8 @@ class TestConfig:
     api_url: str
     api_timeout: int
     headless: bool
+    user_name: str
+    password: str
 
 def load_config() -> TestConfig:
     env_name = os.getenv("TEST_ENV", "staging").lower()
@@ -29,6 +31,8 @@ def load_config() -> TestConfig:
         api_url=os.getenv("API_URL", env_data["api_url"]).rstrip("/"),
         api_timeout=int(os.getenv("API_TIMEOUT", env_data.get("api_timeout", 30))),
         headless=os.getenv("HEADLESS", "true").lower() == "true",
+        user_name=os.environ["USER_NAME"],
+        password=os.environ["PASSWORD"],
     )
 
 config = load_config()

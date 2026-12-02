@@ -38,7 +38,7 @@ def test_check_demo_mvc1(new_page):
     expect(new_page.get_by_text("feed the dog")).to_be_visible()
     expect(new_page.get_by_text("buy chocolates")).to_be_visible()
     new_page.get_by_role("button", name="Clear completed").click()
-    expect(new_page.get_by_role("heading", name="todos")).to_be_visible()  
+    expect(new_page.get_by_role("heading", name="todos")).to_be_visible()
 
 @pytest.mark.ui
 def test_check_demo_mvc2(new_page):
