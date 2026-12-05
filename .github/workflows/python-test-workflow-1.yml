@@ -24,7 +24,7 @@ jobs:
             -   name: Install Playwright browser
                 run: python -m playwright install chromium --with-deps
             -   name: Running test cases
-                run: pytest tests/ui/test_learn_playwright/test_basic_hands_on3.py --tracing=on
+                run: pytest tests/ui/test_learn_playwright/test_html_snippets_set_content.py --tracing=on
             -   name: Saving the artifacts
                 uses: actions/upload-artifact@v7
                 if: ${{ !cancelled() }}
