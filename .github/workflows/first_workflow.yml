@@ -4,9 +4,9 @@
 name: practice_workflow1
 on:                               # for manual trigger - workflow_dispatch
     workflow_dispatch: # need to check
-    push:
-        branches:
-            -   'test'
+    # push:
+    #     branches:
+    #         -   'test'
 jobs:
     first_job:
         runs-on: ubuntu-latest

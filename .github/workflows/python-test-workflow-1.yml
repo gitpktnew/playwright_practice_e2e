@@ -1,0 +1,35 @@
+# a workflow to run a python test case
+name: pytest_basic_1
+on:
+    push:
+        branches:
+            -   'test'
+permissions:
+    contents: read
+jobs:
+    test:
+        timeout-minutes: 10
+        runs-on: ubuntu-latest
+        steps:
+            -   name: Get Code
+                uses: actions/checkout@v7
+            -   name: Setup
+                uses: actions/setup-python@v7
+                with:
+                    python-version: '3.14'
+            -   name: Install dependencies
+                run: |
+                    python -m pip install --upgrade pip
+                    pip install -r requirements.txt
+            -   name: Install Playwright browser
+                run: python -m playwright install chromium --with-deps
+            -   name: Running test cases
+                run: pytest tests/ui/test_learn_playwright/test_basic_hands_on3.py --tracing=on
+            -   name: Saving the artifacts
+                uses: actions/upload-artifact@v7
+                if: ${{ !cancelled() }}
+                with:
+                    name: playwright-traces
+                    path: test-results/
+                    retention-days: 1
+
