@@ -1,0 +1,16 @@
+# This is the first workflow to test
+
+# name of the workflow
+name: practice_workflow1
+on: workflow_dispatch
+jobs:
+    first_job:
+        runs-on: ubuntu-latest
+        steps:
+            -   name: Printing_welcome_msg
+                run: |
+                    echo "My first workflow"
+                    echo "Hope to learn it properly"
+            -   name: Print_termination_msg
+                run: |
+                    echo "The first run was successful!"
