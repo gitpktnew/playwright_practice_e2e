@@ -3,7 +3,7 @@
 # name of the workflow
 name: practice_workflow1
 on:                               # for manual trigger - workflow_dispatch
-    workflow_dispatch: 
+    workflow_dispatch: # need to check
     push:
         branches:
             -   'test'
