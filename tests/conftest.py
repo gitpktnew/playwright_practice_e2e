@@ -1,7 +1,7 @@
 import pytest
 import requests
 from playwright.sync_api import Browser
-from tests.config import TestConfig, config
+# from tests.config import TestConfig, config
 
 
 @pytest.fixture(scope="session")
