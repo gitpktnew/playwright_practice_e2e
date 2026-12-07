@@ -3,7 +3,3 @@ name: Build and Publish Playwright Docker Image
 
 on:
     workflow_dispatch:
-
-jobs:
-    test:
-        runs-on: ubuntu-latest
