@@ -19,3 +19,7 @@ Thumbs.db
 # Image File
 *.png
 *.jpg
+
+# Report files
+*.html
+reports/
