@@ -3,6 +3,8 @@ name: Build and Publish Playwright Docker Image
 
 on:
     workflow_dispatch:
+    push: 
+        branches: [test]
 
 env:
     REGISTRY: ghcr.io
