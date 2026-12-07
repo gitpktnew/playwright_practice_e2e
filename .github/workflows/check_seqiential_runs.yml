@@ -1,0 +1,24 @@
+# check sequential trigger of the runs for jobs
+name: check sequential job run
+
+on:
+    push: 
+        branches: [test]
+
+env:
+    USER_NAME: ${{ github.actor }}
+jobs:
+    test:
+        runs-on: ubuntu-latest
+
+        steps:
+            -   name: Test
+                run: echo "In first job"
+    deployment:
+        needs: [test]
+        runs-on: ubuntu-latest
+        steps:
+            -   name: printing the name of the user
+                run: echo "${{ env.USER_NAME }}"
+    
+
